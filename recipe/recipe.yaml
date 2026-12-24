@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-apache-iceberg
-  version: "2.1.2"
+  version: "2.1.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_apache_iceberg-${{ version }}.tar.gz
-  sha256: 26c313c8694435ad83e79a35d76897827960baff20115cdd7fbaba3caf6c432b
+  sha256: 73ff0a4e13d68309ccf66c38773d1dcbc6e50e8956888fb1a32ad83d4af18d49
 
 build:
   noarch: python
